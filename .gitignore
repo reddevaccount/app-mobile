@@ -36,3 +36,6 @@ Thumbs.db
 
 # EAS
 eas.json.local
+
+# Claude Code local settings
+.claude/settings.local.json
